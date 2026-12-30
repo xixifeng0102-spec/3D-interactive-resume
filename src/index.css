@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+/* Custom theme colors */
+@theme {
+  --color-space-dark: #0a0e27;
+  --color-cyber-cyan: #00f0ff;
+  --color-cyber-purple: #b400ff;
+  --color-cyber-pink: #ff006e;
+  --color-cyber-green: #39ff14;
+}
+
+/* Base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--color-space-dark);
+  color: white;
+}
+
+/* Canvas container */
+canvas {
+  display: block;
+}
